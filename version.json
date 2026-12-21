@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "download_url": "https://github.com/BebrochkaONLINE/Battle-Of-Bases-BCRP-AutoUpdate/releases/download/0.1.0/Battle_Of_Bases_BCRP_0.1.0.apk",
+  "version": "0.1.1",
+  "download_url": "https://github.com/BebrochkaONLINE/Battle-Of-Bases-BCRP-AutoUpdate/releases/download/0.1.1/Battle_Of_Bases_BCRP_0.1.1.apk",
   "sha256": "9f53836b3ebea5ecf2a979f647ae5f519021e87e264d3f59675ae05a2666576f",
-  "description": "Battle Of Bases BCRP 0.1.0",
+  "description": "Battle Of Bases BCRP 0.1.1",
   "mandatory": false
 }
