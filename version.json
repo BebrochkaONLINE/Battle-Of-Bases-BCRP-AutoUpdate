@@ -1,0 +1,7 @@
+{
+  "version": "0.0.0",
+  "version_code": 14,
+  "download_url": "ССЫЛКА_НА_APK",
+  "description": "Система автообновления",
+  "mandatory": false
+}
