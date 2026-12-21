@@ -1,6 +1,6 @@
 {
   "version": "0.0.6",
-  "download_url": "https://github.com/BebrochkaONLINE/Battle-Of-Bases-BCRP-AutoUpdate/releases/download/v0.0.6/Battle_Of_Bases_BCRP_0.0.6.apk",
+  "download_url": "https://github.com/BebrochkaONLINE/Battle-Of-Bases-BCRP-AutoUpdate/releases/download/0.0.6/Battle_Of_Bases_BCRP_0.0.6.apk",
   "sha256": "0e9ffc8fb2f2b4a852ea0bd515f42ae6a1c12585fd1599cda59b1fb8eaf6200e",
   "description": "Battle Of Bases BCRP 0.0.6: Telegram login, Android deep link and updater installation permission.",
   "mandatory": false
