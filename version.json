@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0",
-  "version_code": 14,
-  "download_url": "ССЫЛКА_НА_APK",
-  "description": "Система автообновления",
+  "version": "0.0.1",
+  "download_url": "",
+  "sha256": "",
+  "description": "Первый релиз Battle Of Bases BCRP",
   "mandatory": false
 }
